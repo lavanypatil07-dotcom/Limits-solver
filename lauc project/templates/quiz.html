@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ level|title }} Quiz</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <main>
+        <a href="/levels" class="back">← Change Level</a>
+        <h1>{{ level|title }} Quiz</h1>
+        <p>Choose one answer for every question.</p>
+
+        <form action="/result" method="post">
+            <input type="hidden" name="level" value="{{ level }}">
+            {% for q in questions %}
+                <section class="question">
+                    <h3>Question {{ loop.index }}</h3>
+                    <p>{{ q[0] }}</p>
+                    {% for option in q[1] %}
+                        <label class="option">
+                            <input type="radio" name="answer{{ loop.index0 }}" value="{{ option }}" required>
+                            {{ option }}
+                        </label>
+                    {% endfor %}
+                </section>
+            {% endfor %}
+            <button class="button" type="submit">Submit Quiz</button>
+        </form>
+    </main>
+</body>
+</html>

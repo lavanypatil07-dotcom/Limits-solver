@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <main>
+        <h1>Your Result</h1>
+        <div class="score">
+            <div class="marks">{{ score }} / {{ total }}</div>
+            <h2>{{ percent }}%</h2>
+            {% if percent == 100 %}
+                <p>Excellent! You got all answers correct.</p>
+            {% elif percent >= 60 %}
+                <p>Good work! Practise the questions you missed.</p>
+            {% else %}
+                <p>Keep practising. Read the explanations and try again.</p>
+            {% endif %}
+        </div>
+
+        <h2>Answer Analysis</h2>
+        {% for a in answers %}
+            <section class="question">
+                <h3>Question {{ loop.index }}</h3>
+                <p>{{ a[0] }}</p>
+                {% if a[4] %}
+                    <p class="right">Your answer: {{ a[1] }} — Correct</p>
+                {% else %}
+                    <p class="wrong">Your answer: {{ a[1] }} — Incorrect</p>
+                    <p><b>Correct answer:</b> {{ a[2] }}</p>
+                {% endif %}
+                <p><b>Explanation:</b> {{ a[3] }}</p>
+            </section>
+        {% endfor %}
+        <a class="button" href="/levels">Try Again</a>
+    </main>
+</body>
+</html>

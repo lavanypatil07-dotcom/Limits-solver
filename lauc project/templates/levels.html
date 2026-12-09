@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Choose Level</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <main>
+        <a href="/" class="back">← Home</a>
+        <h1>Choose Your Level</h1>
+        <p>Select one difficulty level to start your quiz.</p>
+        <div class="levels">
+            <a class="level easy" href="/quiz/easy"><h2>Easy</h2><p>10 questions</p></a>
+            <a class="level medium" href="/quiz/medium"><h2>Medium</h2><p>10 questions</p></a>
+            <a class="level hard" href="/quiz/hard"><h2>Hard</h2><p>10 questions</p></a>
+        </div>
+    </main>
+</body>
+</html>

@@ -1,0 +1,159 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background: #f1f4fa;
+    color: #26324b;
+}
+
+.home, main {
+    max-width: 850px;
+    margin: 45px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px #dce1eb;
+}
+
+.home {
+    max-width: 650px;
+    margin-top: 110px;
+    padding: 55px 25px;
+    text-align: center;
+}
+
+.tag {
+    color: #5268c8;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+h1 {
+    color: #293c70;
+}
+
+p {
+    line-height: 1.6;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 13px 25px;
+    color: white;
+    background: #405bc7;
+    border: 0;
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.button:hover {
+    background: #2e459f;
+}
+
+.back {
+    color: #405bc7;
+    text-decoration: none;
+}
+
+.levels {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.level {
+    flex: 1;
+    padding: 20px;
+    border-radius: 9px;
+    color: #26324b;
+    text-decoration: none;
+    text-align: center;
+}
+
+.level p {
+    color: #555;
+}
+
+.easy {
+    background: #e8f7ed;
+}
+
+.medium {
+    background: #fff4dc;
+}
+
+.hard {
+    background: #ffebeb;
+}
+
+.question {
+    margin: 20px 0;
+    padding: 20px;
+    background: #f8f9fc;
+    border: 1px solid #e3e7ef;
+    border-radius: 8px;
+}
+
+.question h3 {
+    color: #405bc7;
+}
+
+.option {
+    display: block;
+    margin: 10px 0;
+    padding: 10px;
+    background: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.option input {
+    margin-right: 8px;
+}
+
+.score {
+    margin: 25px 0;
+    padding: 25px;
+    text-align: center;
+    background: #eef1ff;
+    border-radius: 9px;
+}
+
+.marks {
+    color: #405bc7;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.right {
+    color: green;
+    font-weight: bold;
+}
+
+.wrong {
+    color: #c0392b;
+    font-weight: bold;
+}
+
+@media (max-width: 650px) {
+    .levels {
+        display: block;
+    }
+
+    .level {
+        display: block;
+        margin: 12px 0;
+    }
+
+    main {
+        padding: 20px;
+    }
+}
